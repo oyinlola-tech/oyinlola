@@ -227,7 +227,7 @@ export const work: CaseStudy[] = [
     ],
     stack: ["TypeScript", "Node.js", "pnpm workspaces", "Zod", "Vitest", "changesets", "ESM"],
     links: [
-      { label: "Documentation", href: "https://zudojs.oyinlola.site" },
+      { label: "Documentation", href: "https://zudojs.oluwayemi.me" },
       { label: "Source", href: "https://github.com/oyinlola-tech/zudo" },
     ],
     hue: 210,
@@ -1330,7 +1330,7 @@ export const work: CaseStudy[] = [
       "Ruff",
     ],
     links: [
-      { label: "Live", href: "https://tools.oyinlola.site" },
+      { label: "Live", href: "https://tools.oluwayemi.me" },
       { label: "Source", href: "https://github.com/oyinlola-tech/utils-tools" },
     ],
     hue: 44,

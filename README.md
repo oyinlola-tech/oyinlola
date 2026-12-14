@@ -1,4 +1,4 @@
-# www.oyinlola.site
+# www.oluwayemi.me
 
 Portfolio of **Oluwayemi Oyinlola Michael** — software engineer, backend developer.
 
@@ -50,7 +50,7 @@ npm run check:links   # every URL in content/, for real
 ```
 
 **Facts come from the source.** Profile, bio, CV history, email and phone are
-from oyinlola.site. Project facts are from each repository's README, Prisma
+from oluwayemi.me. Project facts are from each repository's README, Prisma
 schema, route table and package manifest.
 
 ---
@@ -227,7 +227,7 @@ npx vercel
 
 Contact delivery uses `RESEND_API_KEY` and `CONTACT_FROM_EMAIL`; see
 `.env.example`. `GOOGLE_SITE_VERIFICATION` is optional. The generated sitemap
-is available at `https://www.oyinlola.site/sitemap.xml` and is also
+is available at `https://www.oluwayemi.me/sitemap.xml` and is also
 listed by `/robots.txt` for Search Console discovery.
 
 ---
@@ -301,7 +301,7 @@ Set these to switch delivery on (see `.env.example`):
 
 ```
 RESEND_API_KEY=re_...
-CONTACT_FROM_EMAIL="Portfolio <contact@oyinlola.site>"   # verified domain
+CONTACT_FROM_EMAIL="Portfolio <contact@oluwayemi.me>"   # verified domain
 CONTACT_TO_EMAIL=oluwayemioyinlola2@gmail.com            # optional
 ```
 

@@ -1,5 +1,5 @@
 /**
- * Profile facts. Sourced from oyinlola.site (CV, contact), from the
+ * Profile facts. Sourced from oluwayemi.me (CV, contact), from the
  * repositories themselves (counts, stacks), and from positioning the owner
  * of this site wrote directly. Nothing here is invented.
  */
@@ -17,7 +17,7 @@ export const site = {
   timezone: "WAT · UTC+1",
   email: "oluwayemioyinlola2@gmail.com",
   phone: "+234 913 351 9489",
-  url: "https://www.oyinlola.site",
+  url: "https://www.oluwayemi.me",
   available: true,
   availableFor: "Software, full-stack, data and platform engineering roles",
 } as const;
@@ -34,7 +34,7 @@ export const links = {
   github: "https://github.com/oyinlola-tech",
   linkedin: "https://linkedin.com/in/oluwayemioyinlola",
   twitter: "https://twitter.com/oyinlola141",
-  site: "https://www.oyinlola.site",
+  site: "https://www.oluwayemi.me",
   cv: "/cv",
 } as const;
 
@@ -228,7 +228,7 @@ export type Role = {
   points: string[];
 };
 
-/** From the CV published at oyinlola.site/cv. */
+/** From the CV published at oluwayemi.me/cv. */
 export const experience: Role[] = [
   {
     title: "Founder & Lead Engineer",

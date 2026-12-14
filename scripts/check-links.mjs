@@ -47,7 +47,7 @@ async function check(url, attempt = 1) {
       method,
       redirect: "follow",
       signal: AbortSignal.timeout(20_000),
-      headers: { "user-agent": "www.oyinlola.site link check (+https://www.oyinlola.site)" },
+      headers: { "user-agent": "www.oluwayemi.me link check (+https://www.oluwayemi.me)" },
     });
     // Some hosts refuse HEAD outright; fall back once before believing it.
     if (res.status === 405 && method === "HEAD") {
